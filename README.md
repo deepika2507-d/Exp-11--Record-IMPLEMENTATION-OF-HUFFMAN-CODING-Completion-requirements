@@ -26,7 +26,7 @@ Register No: 212224240030
 Program
 ```
 # Get the input String
-input_string = "POOJA SRI P"
+input_string = "DEEPIKA V"
 
 # Calculate frequency of occurrence
 frequency = {}
